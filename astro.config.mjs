@@ -1,5 +1,6 @@
 // @ts-check
 import { defineConfig } from "astro/config";
+import { unified } from "@astrojs/markdown-remark";
 import sitemap from '@astrojs/sitemap';
 import rehypeSlug from "rehype-slug";
 import rehypeHeadingAnchors from "./src/plugins/heading-anchors";
@@ -14,7 +15,9 @@ export default defineConfig({
     remotePatterns: [{ protocol: "https" }],
   },
   markdown: {
-    rehypePlugins: [rehypeSlug, rehypeHeadingAnchors],
+    processor: unified({
+      rehypePlugins: [rehypeSlug, rehypeHeadingAnchors],
+    }),
     shikiConfig: {
       themes: {
         light: "one-light",
