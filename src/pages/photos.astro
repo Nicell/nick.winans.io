@@ -1,0 +1,231 @@
+---
+import { Picture } from "astro:assets";
+import Layout from "../layouts/Layout.astro";
+import { getPhotoGroups } from "../lib/photos";
+
+const groups = getPhotoGroups();
+const photoCount = groups.reduce((count, group) => count + group.photos.length, 0);
+type PhotoList = (typeof groups)[number]["photos"];
+
+function hashString(value: string) {
+  let hash = 0;
+
+  for (let index = 0; index < value.length; index += 1) {
+    hash = (hash * 31 + value.charCodeAt(index)) >>> 0;
+  }
+
+  return hash;
+}
+
+function getOrientation(photo: PhotoList[number]) {
+  if (photo.aspectRatio < 0.85) return "portrait";
+  if (photo.aspectRatio > 1.15) return "landscape";
+  return "square";
+}
+
+function getMixedPhotos(photos: PhotoList) {
+  const orientations = ["portrait", "landscape", "square"] as const;
+  const buckets = {
+    portrait: [] as PhotoList,
+    landscape: [] as PhotoList,
+    square: [] as PhotoList,
+  };
+
+  for (const photo of photos) {
+    buckets[getOrientation(photo)].push(photo);
+  }
+
+  for (const orientation of orientations) {
+    buckets[orientation].sort((a, b) => hashString(a.path) - hashString(b.path));
+  }
+
+  const initialCounts = Object.fromEntries(
+    orientations.map((orientation) => [
+      orientation,
+      Math.max(1, buckets[orientation].length),
+    ]),
+  ) as Record<(typeof orientations)[number], number>;
+  const mixed = [] as PhotoList;
+  let lastOrientation: (typeof orientations)[number] | undefined;
+
+  while (mixed.length < photos.length) {
+    const available = orientations.filter(
+      (orientation) => buckets[orientation].length > 0,
+    );
+    const preferred = available.filter(
+      (orientation) => orientation !== lastOrientation,
+    );
+    const candidates = preferred.length > 0 ? preferred : available;
+    const nextOrientation = candidates.sort(
+      (a, b) =>
+        buckets[b].length / initialCounts[b] -
+          buckets[a].length / initialCounts[a] ||
+        orientations.indexOf(a) - orientations.indexOf(b),
+    )[0];
+
+    if (!nextOrientation) break;
+
+    mixed.push(buckets[nextOrientation].shift()!);
+    lastOrientation = nextOrientation;
+  }
+
+  return mixed;
+}
+
+function getColumns(photos: PhotoList) {
+  const columns = [[], [], []] as PhotoList[];
+  const heights = [0, 0, 0];
+
+  for (const photo of getMixedPhotos(photos)) {
+    const column = heights.indexOf(Math.min(...heights));
+    columns[column].push(photo);
+    heights[column] += 1 / photo.aspectRatio;
+  }
+
+  return columns;
+}
+---
+
+<Layout
+  title="Photos - Nick Winans"
+  description="Photos taken by Nick Winans."
+  mainClass="photos-main"
+  transitions
+>
+  <h1>photos</h1>
+  <p class="gear">Sony a5100, Sigma 18-50mm f/2.8, Sigma 30mm f/1.4.</p>
+
+  {
+    photoCount === 0 ? (
+      <p>
+        Add images under <code>src/photos/China/</code>,{" "}
+        <code>src/photos/Prague/</code>, or another folder, then run{" "}
+        <code>npm run photos:generate</code>.
+      </p>
+    ) : (
+      groups.map((group, groupIndex) => (
+        <section id={group.slug}>
+          <h2>{group.title}</h2>
+          <div class="photos">
+            {getColumns(group.photos).map((column) => (
+              <div class="photo-column">
+                {column.map((photo, index) => (
+                  <a
+                    class="photo"
+                    href={photo.href}
+                    aria-label={photo.title}
+                    data-thumbhash={photo.placeholder.thumbhash}
+                    style={`--ratio: ${photo.aspectRatio}; --placeholder: ${
+                      photo.placeholder.averageColor ?? "transparent"
+                    }; view-transition-name: ${photo.transitionName};`}
+                  >
+                    <Picture
+                      src={photo.image}
+                      widths={[480, 720, 960, 1280]}
+                      sizes="(max-width: 44rem) calc(100vw - 2rem), (min-width: 94rem) calc((92rem - 1.5em) / 3), calc((100vw - 3.5rem) / 3)"
+                      formats={["avif"]}
+                      fallbackFormat="jpg"
+                      quality={82}
+                      loading={groupIndex === 0 && index < 1 ? "eager" : "lazy"}
+                      decoding="async"
+                      alt={photo.title}
+                    />
+                  </a>
+                ))}
+              </div>
+            ))}
+          </div>
+        </section>
+      ))
+    )
+  }
+</Layout>
+
+<style>
+  h1,
+  section > h2,
+  p {
+    max-width: 38.4rem;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  section {
+    margin-top: 2em;
+  }
+
+  .gear {
+    font-size: 0.8rem;
+    opacity: 0.8;
+  }
+
+  .photos {
+    display: grid;
+    align-items: start;
+    gap: 0.75em;
+  }
+
+  .photo-column {
+    display: grid;
+    align-content: start;
+    gap: 0.75em;
+  }
+
+  .photo {
+    position: relative;
+    display: block;
+    overflow: hidden;
+    contain: layout paint;
+    aspect-ratio: var(--ratio);
+    background-color: var(--placeholder);
+    color: inherit;
+  }
+
+  .photo::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background-image: var(--thumbhash);
+    background-position: center;
+    background-size: cover;
+    opacity: 0;
+    transition: opacity 160ms ease;
+  }
+
+  .photo.has-thumbhash::before {
+    opacity: 1;
+  }
+
+  .photo :global(picture),
+  .photo :global(img) {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  .photo :global(img) {
+    display: block;
+    object-fit: cover;
+    border-radius: 0;
+    opacity: 0;
+    transition: opacity 180ms ease;
+  }
+
+  .photo.has-image :global(img) {
+    opacity: 1;
+  }
+
+  .photo :global(picture) {
+    z-index: 2;
+  }
+
+  @media (min-width: 44rem) {
+    .photos {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+</style>
+
+<script src="../scripts/thumbhash-previews.ts"></script>

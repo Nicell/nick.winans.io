@@ -5,9 +5,10 @@
   "private": true,
   "scripts": {
     "dev": "astro dev",
-    "build": "npm run update-submodules && astro build",
+    "build": "npm run photos:generate && npm run update-submodules && astro build",
     "preview": "astro preview",
     "astro": "astro",
+    "photos:generate": "node scripts/generate-photo-placeholders.mjs",
     "update-submodules": "git submodule foreach git pull origin main"
   },
   "dependencies": {
@@ -26,6 +27,8 @@
   "devDependencies": {
     "@cloudflare/workers-types": "^5.20260703.1",
     "@types/react": "^19.2.17",
+    "sharp": "^0.34.4",
+    "thumbhash": "^0.1.1",
     "typescript": "^6.0.3"
   }
 }

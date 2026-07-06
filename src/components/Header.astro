@@ -8,6 +8,8 @@ const currentPath = Astro.url.pathname;
     <span class="sep">/</span>
     <a href="/blog/" class:list={[{ active: currentPath.startsWith("/blog") }]}>blog</a>
     <span class="sep">/</span>
+    <a href="/photos/" class:list={[{ active: currentPath.startsWith("/photos") }]}>photos</a>
+    <span class="sep">/</span>
     <a href="/rss.xml">rss</a>
   </nav>
 </header>

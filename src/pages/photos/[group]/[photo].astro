@@ -1,0 +1,194 @@
+---
+import { Picture } from "astro:assets";
+import type { GetStaticPaths } from "astro";
+import Layout from "../../../layouts/Layout.astro";
+import { getPhotoGroups } from "../../../lib/photos";
+
+export const getStaticPaths = (() => {
+  return getPhotoGroups().flatMap((group) =>
+    group.photos.map((photo) => ({
+      params: { group: group.slug, photo: photo.slug },
+      props: { photo },
+    })),
+  );
+}) satisfies GetStaticPaths;
+
+const { photo } = Astro.props;
+const frameWidth = `min(100%, ${photo.aspectRatio * 78}vh, ${
+  photo.aspectRatio * 58
+}rem)`;
+const frameSizes = `min(calc(100vw - 2rem), ${photo.aspectRatio * 78}vh, ${
+  photo.aspectRatio * 58
+}rem)`;
+const cameraLine = [photo.exif?.camera, photo.exif?.lens].filter(Boolean);
+const settingsLine = [
+  photo.exif?.focalLength,
+  photo.exif?.aperture,
+  photo.exif?.shutterSpeed,
+  photo.exif?.iso,
+].filter(Boolean);
+
+function getCapturedDate(value?: string) {
+  const match = value?.match(/^(\d{4}):(\d{2}):(\d{2})/);
+  if (!match) return;
+
+  return {
+    label: `${match[1]}-${match[2]}-${match[3]}`,
+    datetime: `${match[1]}-${match[2]}-${match[3]}`,
+  };
+}
+
+const capturedDate = getCapturedDate(photo.exif?.capturedAt);
+---
+
+<Layout
+  title={`${photo.title} - Photos - Nick Winans`}
+  description={`${photo.title}, a photo taken by Nick Winans.`}
+  mainClass="photos-main"
+  transitions
+>
+  <p><a href={`/photos/#${photo.groupSlug}`}>&lt;- {photo.group}</a></p>
+
+  <figure>
+    <div
+      class="photo-frame"
+      data-thumbhash={photo.placeholder.thumbhash}
+      style={`--ratio: ${photo.aspectRatio}; --frame-width: ${frameWidth}; --placeholder: ${
+        photo.placeholder.averageColor ?? "transparent"
+      }; view-transition-name: ${photo.transitionName};`}
+    >
+      <Picture
+        src={photo.image}
+        widths={[960, 1440, 2048, 2880]}
+        sizes={frameSizes}
+        formats={["avif"]}
+        fallbackFormat="jpg"
+        quality={90}
+        loading="eager"
+        decoding="async"
+        alt={photo.title}
+      />
+    </div>
+    <figcaption>
+      <span class="caption-title">
+        <span>{photo.title}</span>
+        {
+          capturedDate && (
+            <time datetime={capturedDate.datetime}>{capturedDate.label}</time>
+          )
+        }
+      </span>
+      {
+        cameraLine.length > 0 && (
+          <span class="metadata">
+            {cameraLine.map((item) => <span>{item}</span>)}
+          </span>
+        )
+      }
+      {
+        settingsLine.length > 0 && (
+          <span class="metadata">
+            {settingsLine.map((item) => <span>{item}</span>)}
+          </span>
+        )
+      }
+    </figcaption>
+  </figure>
+</Layout>
+
+<style>
+  figure {
+    margin: 0;
+  }
+
+  p,
+  figcaption {
+    max-width: 38.4rem;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .photo-frame {
+    position: relative;
+    width: var(--frame-width);
+    max-width: 100%;
+    aspect-ratio: var(--ratio);
+    margin-inline: auto;
+    overflow: hidden;
+    contain: layout paint;
+    background-color: var(--placeholder);
+  }
+
+  .photo-frame::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background-image: var(--thumbhash);
+    background-position: center;
+    background-size: cover;
+    opacity: 0;
+    transition: opacity 160ms ease;
+  }
+
+  .photo-frame.has-thumbhash::before {
+    opacity: 1;
+  }
+
+  .photo-frame :global(img) {
+    display: block;
+    object-fit: cover;
+    border-radius: 0;
+    opacity: 0;
+    transition: opacity 180ms ease;
+  }
+
+  .photo-frame.has-image :global(img) {
+    opacity: 1;
+  }
+
+  .photo-frame :global(picture),
+  .photo-frame :global(img) {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  .photo-frame :global(picture) {
+    z-index: 2;
+  }
+
+  figcaption {
+    display: grid;
+    gap: 0.2em;
+    margin-top: 0.5em;
+    font-size: 0.8rem;
+    opacity: 0.8;
+  }
+
+  .caption-title {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5em;
+  }
+
+  .caption-title time {
+    font-size: inherit;
+    opacity: 1;
+  }
+
+  .metadata {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25em 0;
+  }
+
+  .metadata > span:not(:last-child)::after {
+    content: "/";
+    margin-inline: 0.5em;
+    opacity: 0.45;
+  }
+</style>
+
+<script src="../../../scripts/thumbhash-previews.ts"></script>

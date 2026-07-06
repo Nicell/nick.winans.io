@@ -1,6 +1,13 @@
 ---
+import { ClientRouter } from "astro:transitions";
 import Header from "../components/Header.astro";
-const { title = "Nick Winans", description, og } = Astro.props;
+const {
+  title = "Nick Winans",
+  description,
+  og,
+  transitions = false,
+  mainClass,
+} = Astro.props;
 ---
 
 <!doctype html>
@@ -38,6 +45,7 @@ const { title = "Nick Winans", description, og } = Astro.props;
       href={new URL("rss.xml", Astro.site)}
     />
     <link rel="sitemap" href="/sitemap-index.xml" />
+    {transitions && <ClientRouter fallback="swap" />}
     {import.meta.env.PROD && (
       <script defer src="https://umami.winans.io/script.js" data-website-id="667f0c84-4d37-4ab6-84d9-9628e9fdcbee"></script>
     )}
@@ -59,7 +67,7 @@ const { title = "Nick Winans", description, og } = Astro.props;
   </head>
   <body>
     <Header />
-    <main>
+    <main class={mainClass}>
       <slot />
     </main>
   </body>
@@ -117,6 +125,10 @@ const { title = "Nick Winans", description, og } = Astro.props;
   main {
     max-width: 64ch;
     width: 100%;
+  }
+
+  main.photos-main {
+    max-width: min(92rem, calc(100vw - 2rem));
   }
 
   html {

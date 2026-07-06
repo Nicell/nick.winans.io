@@ -1,0 +1,26 @@
+{
+  "cameraNames": {
+    "SONY ILCE-5100": "Sony a5100"
+  },
+  "lensNames": {
+    "18-50mm F2.8 DC DN | Contemporary 021": "Sigma 18-50mm f/2.8",
+    "30mm F1.4 DC DN | Contemporary 016": "Sigma 30mm f/1.4"
+  },
+  "photos": {
+    "/src/photos/Madison/bascom-hall.jpg": {
+      "lens": "SMC Pentax-M 50mm f/1.7",
+      "focalLength": "50mm",
+      "aperture": "f/1.7"
+    },
+    "/src/photos/Madison/bascom-hill.jpg": {
+      "lens": "SMC Pentax-M 50mm f/1.7",
+      "focalLength": "50mm",
+      "aperture": "f/1.7"
+    },
+    "/src/photos/Madison/computer-science-building.jpg": {
+      "lens": "SMC Pentax-M 50mm f/1.7",
+      "focalLength": "50mm",
+      "aperture": "f/1.7"
+    }
+  }
+}

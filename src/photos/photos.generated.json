@@ -1,0 +1,600 @@
+{
+  "/src/photos/Barcelona/buildings.jpg": {
+    "thumbhash": "HikKHYZqiYZPl3dqd6eHh5+F9ndI",
+    "averageColor": "rgb(144 123 97 / 1)",
+    "exif": {
+      "camera": "Sony a5100",
+      "lens": "Sigma 18-50mm f/2.8",
+      "focalLength": "42mm",
+      "aperture": "f/5.6",
+      "shutterSpeed": "1/800s",
+      "iso": "ISO 100",
+      "capturedAt": "2024:04:08 03:40:50"
+    }
+  },
+  "/src/photos/Barcelona/light.jpg": {
+    "thumbhash": "2QcKHYQKpXdqpod5iJeGh+3A9g9u",
+    "averageColor": "rgb(102 98 104 / 1)",
+    "exif": {
+      "camera": "Sony a5100",
+      "lens": "Sigma 18-50mm f/2.8",
+      "focalLength": "30mm",
+      "aperture": "f/2.8",
+      "shutterSpeed": "1/1600s",
+      "iso": "ISO 100",
+      "capturedAt": "2024:04:14 06:21:41"
+    }
+  },
+  "/src/photos/Barcelona/sky.jpg": {
+    "thumbhash": "EfgRFYRHeHh/dod4eHeId/hgYA4V",
+    "averageColor": "rgb(68 72 66 / 1)",
+    "exif": {
+      "camera": "Sony a5100",
+      "lens": "Sigma 18-50mm f/2.8",
+      "focalLength": "21mm",
+      "aperture": "f/2.8",
+      "shutterSpeed": "1/2000s",
+      "iso": "ISO 100",
+      "capturedAt": "2024:04:04 05:34:36"
+    }
+  },
+  "/src/photos/Barcelona/street.jpg": {
+    "thumbhash": "EhgKHQQHuXyEqWeId4iIeIaPYPgI",
+    "averageColor": "rgb(80 68 70 / 1)",
+    "exif": {
+      "camera": "Sony a5100",
+      "lens": "Sigma 18-50mm f/2.8",
+      "focalLength": "50mm",
+      "aperture": "f/2.8",
+      "shutterSpeed": "1/500s",
+      "iso": "ISO 100",
+      "capturedAt": "2024:04:04 02:57:22"
+    }
+  },
+  "/src/photos/China/arches.jpg": {
+    "thumbhash": "UwgGDYACW4s4tYYlireRmym/RGMI",
+    "averageColor": "rgb(83 79 69 / 1)",
+    "exif": {
+      "camera": "Sony a5100",
+      "lens": "Sigma 18-50mm f/2.8",
+      "focalLength": "18mm",
+      "aperture": "f/6.3",
+      "shutterSpeed": "1/320s",
+      "iso": "ISO 100",
+      "capturedAt": "2025:12:28 00:51:09"
+    }
+  },
+  "/src/photos/China/boat.jpg": {
+    "thumbhash": "FwgSFQJ2h493d3hnh3Z4hzpbsNME",
+    "averageColor": "rgb(96 92 90 / 1)",
+    "exif": {
+      "camera": "Sony a5100",
+      "lens": "Sigma 18-50mm f/2.8",
+      "focalLength": "50mm",
+      "aperture": "f/4",
+      "shutterSpeed": "1/1000s",
+      "iso": "ISO 100",
+      "capturedAt": "2025:12:28 01:05:17"
+    }
+  },
+  "/src/photos/China/cat.jpg": {
+    "thumbhash": "WBgSDYKQWHeKd3d3h3h4hy+H8qQ5",
+    "averageColor": "rgb(107 95 89 / 1)",
+    "exif": {
+      "camera": "Sony a5100",
+      "lens": "Sigma 30mm f/1.4",
+      "focalLength": "30mm",
+      "aperture": "f/1.4",
+      "shutterSpeed": "1/1000s",
+      "iso": "ISO 100",
+      "capturedAt": "2025:12:26 00:27:55"
+    }
+  },
+  "/src/photos/China/festive.jpg": {
+    "thumbhash": "HggaDQKmiH+Id2h3d3d4eEVyUEMH",
+    "averageColor": "rgb(125 121 119 / 1)",
+    "exif": {
+      "camera": "Sony a5100",
+      "lens": "Sigma 18-50mm f/2.8",
+      "focalLength": "38mm",
+      "aperture": "f/6.3",
+      "shutterSpeed": "1/800s",
+      "iso": "ISO 100",
+      "capturedAt": "2025:12:28 02:09:42"
+    }
+  },
+  "/src/photos/China/flower.jpg": {
+    "thumbhash": "UhkOHYQ4mHeAd3iXeYaXdgiGcwEn",
+    "averageColor": "rgb(94 82 43 / 1)",
+    "exif": {
+      "camera": "Sony a5100",
+      "lens": "Sigma 18-50mm f/2.8",
+      "focalLength": "50mm",
+      "aperture": "f/3.2",
+      "shutterSpeed": "1/4000s",
+      "iso": "ISO 100",
+      "capturedAt": "2025:12:23 23:06:52"
+    }
+  },
+  "/src/photos/China/flowers.jpg": {
+    "thumbhash": "mRgOFYKjp5dPeIh6hbZneT+B9FUZ",
+    "averageColor": "rgb(114 102 88 / 1)",
+    "exif": {
+      "camera": "Sony a5100",
+      "lens": "Sigma 18-50mm f/2.8",
+      "focalLength": "50mm",
+      "aperture": "f/2.8",
+      "shutterSpeed": "1/2500s",
+      "iso": "ISO 100",
+      "capturedAt": "2025:12:23 23:11:41"
+    }
+  },
+  "/src/photos/China/food.jpg": {
+    "thumbhash": "UBgKFYJgk2rFpJZHemhohAdVYTBG",
+    "averageColor": "rgb(75 63 57 / 1)",
+    "exif": {
+      "camera": "Sony a5100",
+      "lens": "Sigma 30mm f/1.4",
+      "focalLength": "30mm",
+      "aperture": "f/1.4",
+      "shutterSpeed": "1/160s",
+      "iso": "ISO 100",
+      "capturedAt": "2025:12:21 06:44:24"
+    }
+  },
+  "/src/photos/China/lantern.jpg": {
+    "thumbhash": "CigGJQgWupWICdiXmIimlxh2cFEH",
+    "averageColor": "rgb(52 32 38 / 1)",
+    "exif": {
+      "camera": "Sony a5100",
+      "lens": "Sigma 30mm f/1.4",
+      "focalLength": "30mm",
+      "aperture": "f/1.4",
+      "shutterSpeed": "1/200s",
+      "iso": "ISO 100",
+      "capturedAt": "2025:12:21 06:44:08"
+    }
+  },
+  "/src/photos/China/lanterns.jpg": {
+    "thumbhash": "DikKHQSHZ3+IV4hneIZXaGh6gHYH",
+    "averageColor": "rgb(79 59 32 / 1)",
+    "exif": {
+      "camera": "Sony a5100",
+      "lens": "Sigma 18-50mm f/2.8",
+      "focalLength": "30mm",
+      "aperture": "f/2.8",
+      "shutterSpeed": "1/1000s",
+      "iso": "ISO 100",
+      "capturedAt": "2025:12:23 23:25:06"
+    }
+  },
+  "/src/photos/China/lion.jpg": {
+    "thumbhash": "WxgKFYInNWaPh3eHmWloh2VgVgI2",
+    "averageColor": "rgb(119 107 101 / 1)",
+    "exif": {
+      "camera": "Sony a5100",
+      "lens": "Sigma 18-50mm f/2.8",
+      "focalLength": "50mm",
+      "aperture": "f/4",
+      "shutterSpeed": "1/3200s",
+      "iso": "ISO 100",
+      "capturedAt": "2025:12:23 23:07:47"
+    }
+  },
+  "/src/photos/China/neon.jpg": {
+    "thumbhash": "BQgGBYIXh7pyV4eAnmZ1rXCSCA/o",
+    "averageColor": "rgb(24 20 18 / 1)",
+    "exif": {
+      "camera": "Sony a5100",
+      "lens": "Sigma 30mm f/1.4",
+      "focalLength": "30mm",
+      "aperture": "f/1.6",
+      "shutterSpeed": "1/1000s",
+      "iso": "ISO 800",
+      "capturedAt": "2025:12:21 06:16:22"
+    }
+  },
+  "/src/photos/China/photographer.jpg": {
+    "thumbhash": "XCoOHYK0fYabd4eXeKeZkNCoOBCa",
+    "averageColor": "rgb(149 129 62 / 1)",
+    "exif": {
+      "camera": "Sony a5100",
+      "lens": "Sigma 30mm f/1.4",
+      "focalLength": "30mm",
+      "aperture": "f/1.4",
+      "shutterSpeed": "1/30s",
+      "iso": "ISO 100",
+      "capturedAt": "2025:12:22 04:32:53"
+    }
+  },
+  "/src/photos/China/pretty-girl.jpg": {
+    "thumbhash": "yAcGDQKd/KflescE2KrLlwWvULAY",
+    "averageColor": "rgb(33 29 35 / 1)",
+    "exif": {
+      "camera": "Sony a5100",
+      "lens": "Sigma 18-50mm f/2.8",
+      "focalLength": "28mm",
+      "aperture": "f/2.8",
+      "shutterSpeed": "1/60s",
+      "iso": "ISO 100",
+      "capturedAt": "2025:12:23 22:59:53"
+    }
+  },
+  "/src/photos/China/restaurants.jpg": {
+    "thumbhash": "yjgGFQI3Z5d3B6dHd1ynaAum9DJ5",
+    "averageColor": "rgb(64 36 22 / 1)",
+    "exif": {
+      "camera": "Sony a5100",
+      "lens": "Sigma 18-50mm f/2.8",
+      "focalLength": "33mm",
+      "aperture": "f/2.8",
+      "shutterSpeed": "1/160s",
+      "iso": "ISO 100",
+      "capturedAt": "2025:12:26 01:27:15"
+    }
+  },
+  "/src/photos/China/shops.jpg": {
+    "thumbhash": "TQgCFQKidY1oB0wbMDqopZmfFQko",
+    "averageColor": "rgb(59 55 45 / 1)",
+    "exif": {
+      "camera": "Sony a5100",
+      "lens": "Sigma 18-50mm f/2.8",
+      "focalLength": "27mm",
+      "aperture": "f/6.3",
+      "shutterSpeed": "1/60s",
+      "iso": "ISO 160",
+      "capturedAt": "2025:12:28 02:25:06"
+    }
+  },
+  "/src/photos/China/skyline.jpg": {
+    "thumbhash": "AQgCBYBEHbZxeIqQWNmJZ89ifQRG",
+    "averageColor": "rgb(7 3 1 / 1)",
+    "exif": {
+      "camera": "Sony a5100",
+      "lens": "Sigma 18-50mm f/2.8",
+      "focalLength": "50mm",
+      "aperture": "f/2.8",
+      "shutterSpeed": "1/80s",
+      "iso": "ISO 640",
+      "capturedAt": "2025:12:28 06:57:08"
+    }
+  },
+  "/src/photos/China/street.jpg": {
+    "thumbhash": "DAgOBQBoeWl3B4dXmYZ3mIxA4Agl",
+    "averageColor": "rgb(52 48 46 / 1)",
+    "exif": {
+      "camera": "Sony a5100",
+      "lens": "Sigma 18-50mm f/2.8",
+      "focalLength": "50mm",
+      "aperture": "f/2.8",
+      "shutterSpeed": "1/200s",
+      "iso": "ISO 100",
+      "capturedAt": "2025:12:26 02:19:43"
+    }
+  },
+  "/src/photos/Copenhagen/church.jpg": {
+    "thumbhash": "4QcWDQCnh3+Il2eHeHh3eAdxgwVX",
+    "averageColor": "rgb(134 130 136 / 1)",
+    "exif": {
+      "camera": "Sony a5100",
+      "lens": "Sigma 18-50mm f/2.8",
+      "focalLength": "28mm",
+      "aperture": "f/5.6",
+      "shutterSpeed": "1/400s",
+      "iso": "ISO 100",
+      "capturedAt": "2026:03:29 07:17:05"
+    }
+  },
+  "/src/photos/Copenhagen/harbor.jpg": {
+    "thumbhash": "n/cVFYJleIh/d3eIh2eIh1pQcSUF",
+    "averageColor": "rgb(119 123 134 / 1)",
+    "exif": {
+      "camera": "Sony a5100",
+      "lens": "Sigma 18-50mm f/2.8",
+      "focalLength": "18mm",
+      "aperture": "f/2.8",
+      "shutterSpeed": "1/1250s",
+      "iso": "ISO 100",
+      "capturedAt": "2026:03:29 05:54:58"
+    }
+  },
+  "/src/photos/Copenhagen/horse.jpg": {
+    "thumbhash": "ofcJDYBfaXZfh4eDdWl5RnagSh/q",
+    "averageColor": "rgb(128 132 142 / 1)",
+    "exif": {
+      "camera": "Sony a5100",
+      "lens": "Sigma 18-50mm f/2.8",
+      "focalLength": "50mm",
+      "aperture": "f/2.8",
+      "shutterSpeed": "1/2000s",
+      "iso": "ISO 100",
+      "capturedAt": "2026:03:29 07:12:20"
+    }
+  },
+  "/src/photos/Madison/bascom-hall.jpg": {
+    "thumbhash": "mvcJLYRCh5hPhYhoh2iJiKqg5w0q",
+    "averageColor": "rgb(99 103 113 / 1)",
+    "exif": {
+      "camera": "Sony a5100",
+      "lens": "SMC Pentax-M 50mm f/1.7",
+      "focalLength": "50mm",
+      "aperture": "f/1.7",
+      "shutterSpeed": "1/3200s",
+      "iso": "ISO 100",
+      "capturedAt": "2023:11:09 13:06:31"
+    }
+  },
+  "/src/photos/Madison/bascom-hill.jpg": {
+    "thumbhash": "2igOFYRsmIdwiYiLd2d4d4vvnvfc",
+    "averageColor": "rgb(125 105 86 / 1)",
+    "exif": {
+      "camera": "Sony a5100",
+      "lens": "SMC Pentax-M 50mm f/1.7",
+      "focalLength": "50mm",
+      "aperture": "f/1.7",
+      "shutterSpeed": "1/2500s",
+      "iso": "ISO 100",
+      "capturedAt": "2023:11:09 13:06:44"
+    }
+  },
+  "/src/photos/Madison/computer-science-building.jpg": {
+    "thumbhash": "HOcNJYaBhoiPhoend3eIeHuAxQdY",
+    "averageColor": "rgb(98 110 132 / 1)",
+    "exif": {
+      "camera": "Sony a5100",
+      "lens": "SMC Pentax-M 50mm f/1.7",
+      "focalLength": "50mm",
+      "aperture": "f/1.7",
+      "shutterSpeed": "1/4000s",
+      "iso": "ISO 100",
+      "capturedAt": "2023:11:09 13:13:50"
+    }
+  },
+  "/src/photos/Madison/red-rock.jpg": {
+    "thumbhash": "BQgGDYIneoZgeniUamiIbUtAmASF",
+    "averageColor": "rgb(24 20 18 / 1)",
+    "exif": {
+      "camera": "Sony a5100",
+      "lens": "Sigma 30mm f/1.4",
+      "focalLength": "30mm",
+      "aperture": "f/1.4",
+      "shutterSpeed": "1/250s",
+      "iso": "ISO 800",
+      "capturedAt": "2023:11:11 20:35:19"
+    }
+  },
+  "/src/photos/Madison/state-street.jpg": {
+    "thumbhash": "DDkKLQhXdoCIR4iYeHh3d3aAeAeI",
+    "averageColor": "rgb(75 47 24 / 1)",
+    "exif": {
+      "camera": "Sony a5100",
+      "lens": "Sigma 30mm f/1.4",
+      "focalLength": "30mm",
+      "aperture": "f/1.4",
+      "shutterSpeed": "1/60s",
+      "iso": "ISO 800",
+      "capturedAt": "2023:11:11 20:32:29"
+    }
+  },
+  "/src/photos/Prague/above.jpg": {
+    "thumbhash": "nigGDYRnQ3lgaLipuoZ5iK1fxvl3",
+    "averageColor": "rgb(138 118 108 / 1)",
+    "exif": {
+      "camera": "Sony a5100",
+      "lens": "Sigma 18-50mm f/2.8",
+      "focalLength": "18mm",
+      "aperture": "f/5.6",
+      "shutterSpeed": "1/500s",
+      "iso": "ISO 100",
+      "capturedAt": "2026:03:31 04:48:03"
+    }
+  },
+  "/src/photos/Prague/bridges.jpg": {
+    "thumbhash": "HggSFYJ4d4d/h3h5h4eIhVtQwgYF",
+    "averageColor": "rgb(125 121 119 / 1)",
+    "exif": {
+      "camera": "Sony a5100",
+      "lens": "Sigma 18-50mm f/2.8",
+      "focalLength": "35mm",
+      "aperture": "f/4",
+      "shutterSpeed": "1/640s",
+      "iso": "ISO 100",
+      "capturedAt": "2026:04:05 09:31:16"
+    }
+  },
+  "/src/photos/Prague/castle.jpg": {
+    "thumbhash": "XxgGJYZoaHeMeHhvh8dnjHeAdgh4",
+    "averageColor": "rgb(136 123 117 / 1)",
+    "exif": {
+      "camera": "Sony a5100",
+      "lens": "Sigma 18-50mm f/2.8",
+      "focalLength": "50mm",
+      "aperture": "f/4",
+      "shutterSpeed": "1/1250s",
+      "iso": "ISO 100",
+      "capturedAt": "2026:04:05 07:55:35"
+    }
+  },
+  "/src/photos/Prague/church-tower.jpg": {
+    "thumbhash": "XRgSFQJJdp+HiIiZeHd4eKRFUEoE",
+    "averageColor": "rgb(128 115 109 / 1)",
+    "exif": {
+      "camera": "Sony a5100",
+      "lens": "Sigma 18-50mm f/2.8",
+      "focalLength": "34mm",
+      "aperture": "f/2.8",
+      "shutterSpeed": "1/2000s",
+      "iso": "ISO 100",
+      "capturedAt": "2026:04:04 06:03:07"
+    }
+  },
+  "/src/photos/Prague/longest-escalator.jpg": {
+    "thumbhash": "EQgGBYBrGYivilmRhnV/iHqPo6MH",
+    "averageColor": "rgb(72 68 66 / 1)",
+    "exif": {
+      "camera": "Sony a5100",
+      "lens": "Sigma 18-50mm f/2.8",
+      "focalLength": "18mm",
+      "aperture": "f/2.8",
+      "shutterSpeed": "1/60s",
+      "iso": "ISO 400",
+      "capturedAt": "2026:04:04 07:19:42"
+    }
+  },
+  "/src/photos/Prague/metronome.jpg": {
+    "thumbhash": "GecNHQSXeJ+HJ2hYhnl4eXlwlwZ4",
+    "averageColor": "rgb(86 98 120 / 1)",
+    "exif": {
+      "camera": "Sony a5100",
+      "lens": "Sigma 18-50mm f/2.8",
+      "focalLength": "28mm",
+      "aperture": "f/4",
+      "shutterSpeed": "1/800s",
+      "iso": "ISO 100",
+      "capturedAt": "2026:04:05 09:34:18"
+    }
+  },
+  "/src/photos/Prague/old-town-square.jpg": {
+    "thumbhash": "HggODYJoiIefd3h7h5eHdnaAYDYI",
+    "averageColor": "rgb(125 121 119 / 1)",
+    "exif": {
+      "camera": "Sony a5100",
+      "lens": "Sigma 18-50mm f/2.8",
+      "focalLength": "18mm",
+      "aperture": "f/5.6",
+      "shutterSpeed": "1/800s",
+      "iso": "ISO 100",
+      "capturedAt": "2026:03:31 04:48:57"
+    }
+  },
+  "/src/photos/Prague/panorama.jpg": {
+    "thumbhash": "HAgOFQJpd3+IqHjHeHZ4WYdwcwcH",
+    "averageColor": "rgb(117 113 111 / 1)",
+    "exif": {
+      "camera": "Sony a5100",
+      "lens": "Sigma 18-50mm f/2.8",
+      "focalLength": "50mm",
+      "aperture": "f/4",
+      "shutterSpeed": "1/1000s",
+      "iso": "ISO 100",
+      "capturedAt": "2026:04:05 08:44:43"
+    }
+  },
+  "/src/photos/Prague/people.jpg": {
+    "thumbhash": "WwgWDQJph592eIiIiHd4d5RXUHcH",
+    "averageColor": "rgb(115 111 101 / 1)",
+    "exif": {
+      "camera": "Sony a5100",
+      "lens": "Sigma 18-50mm f/2.8",
+      "focalLength": "50mm",
+      "aperture": "f/2.8",
+      "shutterSpeed": "1/2000s",
+      "iso": "ISO 100",
+      "capturedAt": "2026:04:04 06:00:09"
+    }
+  },
+  "/src/photos/Prague/radio.jpg": {
+    "thumbhash": "GOcFDQDYGI+FOVh3mHV4iBiAlwF4",
+    "averageColor": "rgb(82 94 116 / 1)",
+    "exif": {
+      "camera": "Sony a5100",
+      "lens": "Sigma 18-50mm f/2.8",
+      "focalLength": "29mm",
+      "aperture": "f/2.8",
+      "shutterSpeed": "1/60s",
+      "iso": "ISO 125",
+      "capturedAt": "2026:04:10 10:42:53"
+    }
+  },
+  "/src/photos/Prague/subway.jpg": {
+    "thumbhash": "jhgCJYQMRleSengchleKUWx535f3",
+    "averageColor": "rgb(69 57 43 / 1)",
+    "exif": {
+      "camera": "Sony a5100",
+      "lens": "Sigma 18-50mm f/2.8",
+      "focalLength": "50mm",
+      "aperture": "f/2.8",
+      "shutterSpeed": "1/80s",
+      "iso": "ISO 1600",
+      "capturedAt": "2026:04:04 07:16:44"
+    }
+  },
+  "/src/photos/Prague/tower.jpg": {
+    "thumbhash": "nPcNJQSHeG94d3Y4h4homHZwZQdn",
+    "averageColor": "rgb(107 111 121 / 1)",
+    "exif": {
+      "camera": "Sony a5100",
+      "lens": "Sigma 18-50mm f/2.8",
+      "focalLength": "22mm",
+      "aperture": "f/5.6",
+      "shutterSpeed": "1/800s",
+      "iso": "ISO 100",
+      "capturedAt": "2026:04:05 06:11:33"
+    }
+  },
+  "/src/photos/Prague/window.jpg": {
+    "thumbhash": "CggKDYIJd3dol4dyiYh4dwVuYdAn",
+    "averageColor": "rgb(44 40 38 / 1)",
+    "exif": {
+      "camera": "Sony a5100",
+      "lens": "Sigma 18-50mm f/2.8",
+      "focalLength": "18mm",
+      "aperture": "f/5.6",
+      "shutterSpeed": "1/500s",
+      "iso": "ISO 100",
+      "capturedAt": "2026:03:31 04:43:10"
+    }
+  },
+  "/src/photos/San Francisco/bridge.jpg": {
+    "thumbhash": "oucVDYJ4d3h/iHiGeGh3d4DQGAld",
+    "averageColor": "rgb(128 140 146 / 1)",
+    "exif": {
+      "camera": "Sony a5100",
+      "lens": "Sigma 18-50mm f/2.8",
+      "focalLength": "50mm",
+      "aperture": "f/6.3",
+      "shutterSpeed": "1/250s",
+      "iso": "ISO 100",
+      "capturedAt": "2025:09:12 19:31:07"
+    }
+  },
+  "/src/photos/San Francisco/buildings.jpg": {
+    "thumbhash": "0RgKDYIKWJaeo2mGd4pnh1+D83U4",
+    "averageColor": "rgb(84 72 50 / 1)",
+    "exif": {
+      "camera": "Sony a5100",
+      "lens": "Sigma 18-50mm f/2.8",
+      "focalLength": "50mm",
+      "aperture": "f/2.8",
+      "shutterSpeed": "1/1250s",
+      "iso": "ISO 100",
+      "capturedAt": "2025:09:03 19:54:35"
+    }
+  },
+  "/src/photos/San Francisco/neon.jpg": {
+    "thumbhash": "CtcFHYRAp3iUeHh8lXiWlX9181YG",
+    "averageColor": "rgb(21 41 59 / 1)",
+    "exif": {
+      "camera": "Sony a5100",
+      "lens": "Sigma 18-50mm f/2.8",
+      "focalLength": "24mm",
+      "aperture": "f/5.6",
+      "shutterSpeed": "1/640s",
+      "iso": "ISO 100",
+      "capturedAt": "2025:09:03 20:07:40"
+    }
+  },
+  "/src/photos/San Francisco/path.jpg": {
+    "thumbhash": "lxgGDQICmI2F5ofJhpA7OJD6Blmf",
+    "averageColor": "rgb(106 94 80 / 1)",
+    "exif": {
+      "camera": "Sony a5100",
+      "lens": "Sigma 18-50mm f/2.8",
+      "focalLength": "34mm",
+      "aperture": "f/2.8",
+      "shutterSpeed": "1/250s",
+      "iso": "ISO 100",
+      "capturedAt": "2025:09:12 19:45:52"
+    }
+  }
+}
