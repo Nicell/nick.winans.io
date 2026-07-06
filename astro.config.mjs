@@ -1,5 +1,5 @@
 // @ts-check
-import { defineConfig } from "astro/config";
+import { defineConfig, sharpImageService } from "astro/config";
 import { unified } from "@astrojs/markdown-remark";
 import sitemap from '@astrojs/sitemap';
 import rehypeSlug from "rehype-slug";
@@ -13,6 +13,12 @@ export default defineConfig({
   integrations: [sitemap(), copyAudioFiles()],
   image: {
     remotePatterns: [{ protocol: "https" }],
+    service: sharpImageService({
+      avif: {
+        effort: 3,
+        chromaSubsampling: "4:4:4",
+      },
+    }),
   },
   markdown: {
     processor: unified({
