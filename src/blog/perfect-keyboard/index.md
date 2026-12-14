@@ -34,13 +34,9 @@ Great switches are only one part of the equation. After picking my switches, I'l
 
 A new PCB will also be part of the design. No working around a separate microcontroller board like the nice!nano. By integrating the wireless controller directly onto the board, the final build can be slimmer and more cohesive.
 
-I'm excited.
+I've gone ahead and ordered a [Gateron KS-33 switch tester](https://www.gateron.com/products/gateron-low-profile-switches-series-tester-with-sample-set) and [every Choc v2 switch](https://kailhswitch.net/collections/choc-switch) I could find.
 
-## What's Next?
-
-I've gone ahead and ordered a [Gateron KS-33 switch tester](https://www.gateron.com/products/gateron-low-profile-switches-series-tester-with-sample-set) and [every Choc v2 switch](https://kailhswitch.net/collections/choc-switch) I could find. In the next post, I'll share my thoughts on the switches and which ones I choose.
-
-I want to share every step of the process of building this keyboard. My goal isn't just to show off the final product, but to help you understand how each part fits together to create the best possible keyboard (for me, at least!).
+I'm excited!
 
 [Lily58]: https://typeractive.xyz/pages/build/lily58_choc?c=%257B%2522cases%2522%253A%2522navy-3dp%2522%252C%2522display_covers%2522%253A%2522navy-3dp-cutout%2522%252C%2522batteries%2522%253A%2522110mah-3-7v-lipo%2522%252C%2522headers%2522%253A%2522no-solder-view%2522%252C%2522microcontrollers%2522%253A%2522nice-nano%2522%252C%2522displays%2522%253A%2522nice-view%2522%252C%2522switches%2522%253A%2522kailh-choc-red%2522%252C%2522keycaps%2522%253A%2522sc-mbk-legend-ergo%2522%257D&e=%255B%255D
 [Corne Premium]: https://typeractive.xyz/pages/build/corne_choc?c=%257B%2522cases%2522%253A%2522midnight-premium%2522%252C%2522display_covers%2522%253A%2522clear-acrylic%2522%252C%2522batteries%2522%253A%2522110mah-3-7v-lipo%2522%252C%2522headers%2522%253A%2522no-solder-view%2522%252C%2522microcontrollers%2522%253A%2522nice-nano%2522%252C%2522displays%2522%253A%2522nice-view%2522%252C%2522switches%2522%253A%2522kailh-choc-pink%2522%252C%2522keycaps%2522%253A%2522mbk-hypersonic%2522%257D&e=%255B%255D
